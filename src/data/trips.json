@@ -1,0 +1,267 @@
+{
+  "trips": [
+    {
+      "id": 1,
+      "slug": "iceland-aurora-2025",
+      "status": "live",
+      "distance": "1,847 km",
+      "title": "Iceland Aurora & Fire",
+      "dates": {
+        "start": "2025-03-20",
+        "end": "2025-03-30"
+      },
+      "duration": "11 days / 10 nights",
+      "difficulty": "Easy–Moderate",
+      "groupSize": "8-12",
+      "price": 249000,
+      "priceUSD": 2999,
+      "currency": "INR",
+      "description": "Epic Aurora photography adventure through Iceland's dramatic landscapes - from volcanic waterfalls to glacial lagoons. Experience the magic of the Northern Lights with professional photography guidance.",
+      "heroImage": "/images/hero/hero1.jpg",
+      "shortDesc": "Chase the Northern Lights and Iceland's dramatic landscapes on this unforgettable 11-day photography expedition.",
+      "stats": {
+        "cars": 3,
+        "travelers": 12,
+        "roadTrips": 1
+      },
+      "itinerary": [
+        {
+          "day": 1,
+          "date": "MARCH 20 - SAT",
+          "title": "Arrive in Iceland",
+          "activities": "REACH ICELAND | TRIP BRIEF | DINNER & REST"
+        },
+        {
+          "day": 2,
+          "date": "MARCH 21 - SUN",
+          "title": "Golden Circle Adventure",
+          "activities": "GOLDEN CIRCLE: THINGVELLIR & SILFRA | GULLFOSS | GEYSIR | KERID CARTER"
+        },
+        {
+          "day": 3,
+          "date": "MARCH 22 - MON",
+          "title": "Waterfalls & Black Sand Beach",
+          "activities": "CHASING WATERFALLS | DC CRASH SITE | BLACK SAND BEACH"
+        },
+        {
+          "day": 4,
+          "date": "MARCH 23 - TUE",
+          "title": "Cliffs, Caves & Glaciers",
+          "activities": "CLIFFS | CAVES | CANYONS | GLACIERS"
+        },
+        {
+          "day": 5,
+          "date": "MARCH 24 - WED",
+          "title": "Ice Cave & Diamond Beach",
+          "activities": "ICE CAVE ADVENTURE | GLACIER LAGOON BOAT RIDE | DIAMOND BEACH"
+        },
+        {
+          "day": 6,
+          "date": "MARCH 25 - THU",
+          "title": "Vestahorn & East Iceland",
+          "activities": "VESTAHORN | DRIVE TO EGILSSTADIR | DINNER & REST"
+        },
+        {
+          "day": 7,
+          "date": "MARCH 26 - FRI",
+          "title": "Studlagil Canyon & Myvatn",
+          "activities": "STUDLAGIL CANYON | EXPLORE MARS-LIKE LANDSCAPES OF MYVATN | ENJOY A GEOTHERMAL BATH"
+        },
+        {
+          "day": 8,
+          "date": "MARCH 27 - SAT",
+          "title": "Myvatn Geothermal & Akureyri",
+          "activities": "EXPLORE MYVATN GEOTHERMAL AREA & HEAD TO AKUREYRI - THE NORTHERN CAPITAL CITY"
+        },
+        {
+          "day": 9,
+          "date": "MARCH 28 - SUN",
+          "title": "Kirkjufell Mountain",
+          "activities": "DRIVE TO ONE OF THE MOST PHOTOGRAPHED MOUNTAINS IN THE WORLD"
+        },
+        {
+          "day": 10,
+          "date": "MARCH 29 - MON",
+          "title": "Snæfellsnes Peninsula",
+          "activities": "EXPLORE VOLCANOES & COASTAL TOWN OF ARNARSTAPI | NORTHERN LIGHTS AT THE BLACK CHURCH"
+        },
+        {
+          "day": 11,
+          "date": "MARCH 30 - TUE",
+          "title": "Departure Day",
+          "activities": "EXPLORE REYKJAVIK DOWNTOWN & DEPART AS PER FLIGHT SCHEDULE (EVE FLIGHT)"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "GOLDEN CIRCLE",
+          "description": "Discover the Golden Circle—Iceland's most iconic route. Walk between continents at Thingvellir National Park, feel the heat and erupt at Geysir, and stand in awe of the mighty Gullfoss waterfall."
+        },
+        {
+          "title": "CHASING WATERFALLS",
+          "description": "Stand in awe of Iceland's iconic waterfalls—Skógafoss and Seljalandsfoss, where you can walk behind the curtain of water for a magical perspective. Visit Skógafoss, whose sheer power you'll feel deep in your chest."
+        },
+        {
+          "title": "BLACK SAND BEACH & THE DIAMOND BEACH",
+          "description": "Wander along Iceland's cinematic shoreline—where towering basalt columns meet roaring Atlantic waves at Black Sand Beach, and glittering icebergs wash ashore like scattered jewels at the breathtaking Diamond Beach."
+        },
+        {
+          "title": "DC-3 PLANE WRECK ON SOLHEIMASANDUR",
+          "description": "Ride a super jeep across black sand deserts to the haunting remains of a U.S. Navy aircraft, now an otherworldly photo spot."
+        },
+        {
+          "title": "GLACIER HIKE & ICE CAVE ADVENTURE",
+          "description": "For the truly adventurous, step onto a glacier or descend into a crystal-blue ice cave for an unforgettable experience."
+        },
+        {
+          "title": "MYVATN GEOTHERMAL AREA",
+          "description": "Step into a surreal landscape of steaming vents, bubbling mud pools, and volcanic craters—where Iceland's raw geothermal power shapes otherworldly beauty."
+        },
+        {
+          "title": "SNÆFELLSNES PENINSULA",
+          "description": "Often called 'Iceland in Miniature,' this stunning peninsula boasts glaciers, volcanoes, lava fields, black and golden beaches, and the iconic Kirkjufell mountain into one unforgettable region."
+        },
+        {
+          "title": "CHARMING ICELANDIC VILLAGES",
+          "description": "Discover local culture and warm hospitality in postcard-perfect towns like Vík and Höfn."
+        }
+      ],
+      "includes": [
+        "Twin-shared accommodations",
+        "4x4 car rentals, fuel & tolls",
+        "National park entries",
+        "Geothermal spa visits",
+        "Shuttle to DC-3 plane wreck",
+        "Ice cave adventure",
+        "Northern Lights hunting",
+        "Professional photography package",
+        "Airport transfers",
+        "Photography workshops",
+        "Group photo editing sessions",
+        "24/7 support during trip"
+      ],
+      "excludes": [
+        "International flight tickets",
+        "Visa charges",
+        "Meals & personal expenses",
+        "Travel insurance",
+        "Photography equipment rental",
+        "Alcoholic beverages"
+      ],
+      "faq": [
+        {
+          "question": "Do I need professional photography experience?",
+          "answer": "Not at all! Our expedition welcomes photographers of all levels. Adithya provides hands-on guidance, workshops, and personalized instruction to help you capture stunning shots regardless of your experience level."
+        },
+        {
+          "question": "What's the ideal group size?",
+          "answer": "We maintain small groups of maximum 12 travelers to ensure personalized attention, better photography opportunities, and a more intimate experience with Iceland's landscapes."
+        },
+        {
+          "question": "What vehicles will we use for transportation?",
+          "answer": "We use comfortable 4x4 vehicles that can handle Iceland's diverse terrain, including F-roads to reach remote locations. All fuel, tolls, and parking fees are included."
+        },
+        {
+          "question": "Who is the trip leader?",
+          "answer": "Adithya Subramaniam, a professional adventure photographer and travel expert, leads every expedition. With years of Iceland experience, he knows the best spots and optimal timing for incredible shots."
+        },
+        {
+          "question": "Do I need driving experience in Iceland?",
+          "answer": "No driving required! Our professional drivers handle all transportation, allowing you to focus entirely on photography and enjoying the stunning landscapes."
+        },
+        {
+          "question": "What exactly is included in the package?",
+          "answer": "Twin-shared accommodations, all transportation, national park entries, geothermal spa visits, ice cave adventures, Northern Lights hunting, professional photography guidance, and airport transfers."
+        },
+        {
+          "question": "What's not included in the pricing?",
+          "answer": "International flights, visa charges, meals, personal expenses, travel insurance, and photography equipment rental are not included. We can help arrange these separately."
+        },
+        {
+          "question": "Are Northern Lights guaranteed?",
+          "answer": "While we can't control nature, we maximize your chances with optimal timing, location scouting, and multiple hunting sessions. March offers excellent Northern Lights visibility in Iceland."
+        },
+        {
+          "question": "How should I prepare for Iceland's weather?",
+          "answer": "We'll provide a detailed packing list including waterproof layers, warm clothing, and proper footwear. Iceland's weather can be unpredictable, so preparation is key for comfort and safety."
+        }
+      ],
+      "paymentTerms": {
+        "deposit": "50% to confirm booking",
+        "fullPayment": "2 weeks before trip start",
+        "gstTcs": "Additional GST & TCS applicable"
+      },
+      "cancellation": {
+        "free": "Up to 30 days before trip start",
+        "charged25": "15–30 days before trip start (25% cancellation fee)",
+        "noRefund": "Within 14 days of trip start (no refund)"
+      },
+      "contact": {
+        "phone": "+917373076000",
+        "whatsappMessage": "Hi! I'm interested in the Iceland Photography Expedition (March 20-30). Can you provide more details?"
+      }
+    },
+    {
+      "id": 2,
+      "slug": "norway-fjords-2025",
+      "status": "coming-soon",
+      "title": "Norway Fjord Lights",
+      "dates": {
+        "start": "2025-10-08",
+        "end": "2025-10-17"
+      },
+      "duration": "10 days / 9 nights",
+      "difficulty": "Easy–Moderate",
+      "groupSize": "8-12",
+      "price": 0,
+      "priceUSD": 0,
+      "currency": "INR",
+      "description": "Chase the Northern Lights above towering fjords on this immersive photography expedition through Norway.",
+      "heroImage": "/images/hero/hero2.jpg",
+      "shortDesc": "Photograph Norway's legendary fjords and aurora skies on a carefully curated 10-day expedition.",
+      "stats": { "cars": 3, "travelers": 12, "roadTrips": 1 },
+      "itinerary": [],
+      "includes": [],
+      "excludes": [],
+      "highlights": [],
+      "faq": [],
+      "paymentTerms": {},
+      "cancellation": {},
+      "contact": {
+        "phone": "+917373076000",
+        "whatsappMessage": "Hi! I'd like to be notified when the Norway Fjord Lights expedition is open for bookings."
+      }
+    },
+    {
+      "id": 3,
+      "slug": "patagonia-2026",
+      "status": "coming-soon",
+      "title": "Patagonia End of Earth",
+      "dates": {
+        "start": "2026-03-12",
+        "end": "2026-03-22"
+      },
+      "duration": "11 days / 10 nights",
+      "difficulty": "Moderate",
+      "groupSize": "8-10",
+      "price": 0,
+      "priceUSD": 0,
+      "currency": "INR",
+      "description": "At the end of the world, landscapes reveal themselves in their most raw and untouched form. Glaciers, condors, and Torres del Paine.",
+      "heroImage": "/images/hero/hero3.jpg",
+      "shortDesc": "Venture to the tip of South America and capture Patagonia's raw wilderness on this 11-day photography expedition.",
+      "stats": { "cars": 3, "travelers": 10, "roadTrips": 1 },
+      "itinerary": [],
+      "includes": [],
+      "excludes": [],
+      "highlights": [],
+      "faq": [],
+      "paymentTerms": {},
+      "cancellation": {},
+      "contact": {
+        "phone": "+917373076000",
+        "whatsappMessage": "Hi! I'd like to be notified when the Patagonia expedition is open for bookings."
+      }
+    }
+  ]
+}

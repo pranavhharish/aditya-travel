@@ -1,0 +1,238 @@
+{
+  "home": {
+    "hero": {
+      "title": "ICELAND",
+      "subtitle": "AURORA & FIRE",
+      "description": "An epic 11-day photography expedition through Iceland's most dramatic landscapes",
+      "cta_primary": {
+        "text": "Book Your Adventure",
+        "action": "open_booking"
+      },
+      "cta_secondary": {
+        "text": "View Itinerary",
+        "link": "/adventures/iceland-aurora-2025"
+      }
+    },
+    "hero_slides": [
+      {
+        "src": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?q=80&w=1074&auto=format&fit=crop",
+        "alt": "Scotland landscape",
+        "title": "Scotland",
+        "description": "Experience the mystical Highlands under twilight skies and misty lochs."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1439792675105-701e6a4ab6f0?q=80&w=1173&auto=format&fit=crop",
+        "alt": "Norway landscape",
+        "title": "Norway",
+        "description": "Chase the Northern Lights under star-lit skies along scenic fjord roads."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1483982258113-b72862e6cff6?q=80&w=1170&auto=format&fit=crop",
+        "alt": "New Zealand landscape",
+        "title": "New Zealand",
+        "description": "Wander dramatic, mist-laden mountain paths that feel straight out of a dream."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1477346611705-65d1883cee1e?q=80&w=2070&auto=format&fit=crop",
+        "alt": "Japan landscape",
+        "title": "Japan",
+        "description": "Discover serene mountain temples shrouded in dusk and ancient forest trails."
+      }
+    ],
+    "about": {
+      "title": "ICELAND CAPTURED",
+      "headline": "more than a road trip.",
+      "helper": "↳ professional photo package — yours to keep",
+      "bio": "Join adventure photographer Adithya Subramaniam on an unforgettable journey through Iceland's raw beauty. From the dancing Northern Lights to thundering waterfalls and ancient ice caves, this expedition is designed for photographers of all levels who want to capture the extraordinary.",
+      "cta": {
+        "text": "Meet Your Guide",
+        "link": "/about"
+      }
+    },
+    "gallery_preview": {
+      "title": "EPIC MOMENTS",
+      "subtitle": "Captured on Previous Expeditions",
+      "cta": {
+        "text": "View Full Gallery",
+        "link": "/gallery"
+      }
+    },
+    "final_cta": {
+      "title": "YOUR ADVENTURE AWAITS",
+      "subtitle": "Limited spots available for 2025 expeditions",
+      "description": "Small groups, expert guidance, and unforgettable photographic opportunities",
+      "cta": {
+        "text": "Secure Your Spot",
+        "action": "open_booking"
+      }
+    }
+  },
+  "adventures": {
+    "hero": {
+      "title": "EPIC",
+      "subtitle": "ADVENTURES",
+      "description": "Join expert-led photography expeditions to the world's most breathtaking destinations"
+    },
+    "section_title": "UPCOMING",
+    "section_subtitle": "EXPEDITIONS",
+    "section_description": "Small groups, expert guidance, and unforgettable photographic opportunities",
+    "coming_soon": {
+      "title": "MORE ADVENTURES COMING SOON",
+      "description": "Stay tuned for exciting new destinations and photography expeditions",
+      "cta": {
+        "text": "Get Notified",
+        "action": "whatsapp",
+        "message": "Hi! I'd like to stay updated about new adventure trips."
+      }
+    },
+    "empty_state": {
+      "message": "No adventures available at the moment. Check back soon!"
+    }
+  },
+  "trip": {
+    "hero": {
+      "subtitle": "Epic Pictures Guaranteed"
+    },
+    "hero_slides": [
+      {
+        "src": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?q=80&w=1074&auto=format&fit=crop",
+        "alt": "Scotland landscape",
+        "title": "Scotland",
+        "description": "Experience the mystical Highlands under twilight skies and misty lochs."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1439792675105-701e6a4ab6f0?q=80&w=1173&auto=format&fit=crop",
+        "alt": "Norway landscape",
+        "title": "Norway",
+        "description": "Chase the Northern Lights under star-lit skies along scenic fjord roads."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1483982258113-b72862e6cff6?q=80&w=1170&auto=format&fit=crop",
+        "alt": "New Zealand landscape",
+        "title": "New Zealand",
+        "description": "Wander dramatic, mist-laden mountain paths that feel straight out of a dream."
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1477346611705-65d1883cee1e?q=80&w=2070&auto=format&fit=crop",
+        "alt": "Japan landscape",
+        "title": "Japan",
+        "description": "Discover serene mountain temples shrouded in dusk and ancient forest trails."
+      }
+    ],
+    "sections": {
+      "stats": {
+        "title": "TRIP SNAPSHOT"
+      },
+      "itinerary": {
+        "title": "DAY-BY-DAY",
+        "subtitle": "ITINERARY"
+      },
+      "highlights": {
+        "title": "TRIP",
+        "subtitle": "HIGHLIGHTS",
+        "description": "Embark on an unforgettable journey through Iceland's most iconic and awe-inspiring landscapes."
+      },
+      "inclusions": {
+        "title": "WHAT'S INCLUDED",
+        "includes_label": "Included",
+        "excludes_label": "Not Included"
+      },
+      "faq": {
+        "title": "FREQUENTLY",
+        "subtitle": "ASKED QUESTIONS"
+      },
+      "booking_cta": {
+        "title": "READY FOR THE ADVENTURE?",
+        "subtitle": "Secure your spot on this epic photography expedition",
+        "cta": {
+          "text": "Book Now",
+          "action": "open_booking"
+        }
+      }
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "MEET YOUR",
+      "subtitle": "ADVENTURE GUIDE"
+    },
+    "eyebrow": "From Adithya Subramaniam",
+    "bio": {
+      "intro": "Adithya Subramaniam is an adventure photographer and expedition leader specializing in extreme landscapes and Northern Lights photography.",
+      "experience": "With over 50 international expeditions and thousands of hours in the field, Adithya combines technical photography expertise with deep knowledge of Iceland's hidden gems.",
+      "teaching": "His teaching philosophy focuses on helping photographers of all levels capture extraordinary images while experiencing the thrill of adventure travel."
+    },
+    "cta": {
+      "text": "Join an Expedition",
+      "link": "/adventures"
+    }
+  },
+  "gallery": {
+    "hero": {
+      "title": "GALLERY",
+      "subtitle": "Epic Moments Captured",
+      "description": "A collection of breathtaking photographs from Iceland and beyond"
+    }
+  },
+  "booking": {
+    "modal": {
+      "title": "Secure Your Spot",
+      "subtitle": "Fill in your details and we'll get back to you shortly.",
+      "form": {
+        "trip_label": "Select Trip",
+        "trip_placeholder": "Choose an adventure...",
+        "name_label": "Full name",
+        "email_label": "Email",
+        "phone_label": "Phone / WhatsApp",
+        "message_label": "Anything we should know?",
+        "message_placeholder": "Preferred dates, questions, special requests...",
+        "submit_button": "Submit",
+        "submitting_button": "Submitting..."
+      },
+      "success_message": "Thanks! We've received your details. We'll reach out shortly.",
+      "privacy_note": "We respect your privacy. Your information is used only to contact you about the trip."
+    },
+    "flow": {
+      "steps": [
+        {
+          "id": "trip",
+          "question": "Which expedition\nwould you like to join?",
+          "helper": "↳ press ↵ to continue"
+        },
+        {
+          "id": "name",
+          "question": "Hi, what's\nyour name?",
+          "helper": "↳ press ↵ to continue"
+        },
+        {
+          "id": "email",
+          "question": "What's your\nemail address?",
+          "helper": "↳ press ↵ to continue"
+        },
+        {
+          "id": "phone",
+          "question": "And your phone\nor WhatsApp?",
+          "helper": "↳ press ↵ to continue"
+        },
+        {
+          "id": "message",
+          "question": "Anything we\nshould know?",
+          "helper": "Optional — press ↵ to submit"
+        }
+      ],
+      "back_label": "← back",
+      "next_label": "next →",
+      "submit_label": "submit →",
+      "submitting_label": "sending…"
+    }
+  },
+  "thank_you": {
+    "title": "THANK YOU!",
+    "subtitle": "Your adventure booking request has been received",
+    "message": "We'll get back to you within 24 hours with more details and next steps.",
+    "cta": {
+      "text": "Back to Home",
+      "link": "/"
+    }
+  }
+}

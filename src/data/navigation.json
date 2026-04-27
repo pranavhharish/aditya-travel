@@ -1,0 +1,129 @@
+{
+  "navbar": {
+    "left": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "id": "adventures",
+        "label": "Adventures",
+        "href": "/adventures"
+      }
+    ],
+    "right": [
+      {
+        "id": "gallery",
+        "label": "Gallery",
+        "href": "/gallery"
+      },
+      {
+        "id": "about",
+        "label": "About",
+        "href": "/about"
+      }
+    ],
+    "logo": {
+      "text": "ADITYA",
+      "href": "/"
+    }
+  },
+  "footer": {
+    "sections": [
+      {
+        "title": "Explore",
+        "links": [
+          {
+            "label": "Adventures",
+            "href": "/adventures",
+            "external": false
+          },
+          {
+            "label": "Gallery",
+            "href": "/gallery",
+            "external": false
+          },
+          {
+            "label": "About",
+            "href": "/about",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          {
+            "label": "WhatsApp",
+            "href": "https://wa.me/917373076000",
+            "external": true
+          },
+          {
+            "label": "Instagram",
+            "href": "https://instagram.com/adithyasubramaniam",
+            "external": true
+          },
+          {
+            "label": "Email",
+            "href": "mailto:hello@adithyaadventures.com",
+            "external": true
+          }
+        ]
+      }
+    ],
+    "bottom": {
+      "copyright": "© 2025 Aditya Adventures. All rights reserved.",
+      "tagline": "Epic Adventures, Unforgettable Memories"
+    }
+  },
+  "social": {
+    "instagram": {
+      "url": "https://instagram.com/adithyasubramaniam",
+      "icon": "instagram",
+      "label": "Follow on Instagram"
+    },
+    "whatsapp": {
+      "url": "https://wa.me/917373076000",
+      "icon": "message-circle",
+      "label": "Chat on WhatsApp",
+      "default_message": "Hi! I'm interested in learning more about the photography expeditions."
+    }
+  },
+  "mobile": {
+    "menu_items": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "id": "adventures",
+        "label": "Adventures",
+        "href": "/adventures"
+      },
+      {
+        "id": "gallery",
+        "label": "Gallery",
+        "href": "/gallery"
+      },
+      {
+        "id": "about",
+        "label": "About",
+        "href": "/about"
+      }
+    ],
+    "bottom_bar": [
+      {
+        "id": "gallery",
+        "icon": "image",
+        "href": "/gallery"
+      },
+      {
+        "id": "whatsapp",
+        "icon": "message-circle",
+        "action": "whatsapp"
+      }
+    ]
+  }
+}

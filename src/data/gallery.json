@@ -1,0 +1,417 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "label": "All",
+      "description": "All gallery images"
+    },
+    {
+      "id": "aurora",
+      "label": "Northern Lights",
+      "description": "Aurora borealis photography"
+    },
+    {
+      "id": "landscapes",
+      "label": "Landscapes",
+      "description": "Iceland's dramatic landscapes"
+    },
+    {
+      "id": "waterfalls",
+      "label": "Waterfalls",
+      "description": "Cascading waterfalls"
+    },
+    {
+      "id": "ice",
+      "label": "Ice & Glaciers",
+      "description": "Ice caves and glaciers"
+    },
+    {
+      "id": "coastal",
+      "label": "Coastal",
+      "description": "Coastlines and black sand beaches"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "filename": "gallery1.jpg",
+      "path": "/images/gallery/gallery1.jpg",
+      "alt": "Northern Lights over Iceland landscape",
+      "category": "aurora",
+      "tags": ["aurora", "night", "landscape"],
+      "featured": true,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 2,
+      "filename": "gallery2.jpg",
+      "path": "/images/gallery/gallery2.jpg",
+      "alt": "Iceland waterfall and mountain vista",
+      "category": "waterfalls",
+      "tags": ["waterfall", "mountains", "landscape"],
+      "featured": true,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 3,
+      "filename": "gallery3.jpg",
+      "path": "/images/gallery/gallery3.jpg",
+      "alt": "Dramatic Iceland landscape",
+      "category": "landscapes",
+      "tags": ["landscape", "mountains", "dramatic"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 4,
+      "filename": "gallery4.jpg",
+      "path": "/images/gallery/gallery4.jpg",
+      "alt": "Iceland glacier and ice formations",
+      "category": "ice",
+      "tags": ["glacier", "ice", "landscape"],
+      "featured": true,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 5,
+      "filename": "gallery5.jpg",
+      "path": "/images/gallery/gallery5.jpg",
+      "alt": "Coastal Iceland scenery",
+      "category": "coastal",
+      "tags": ["coast", "ocean", "landscape"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 6,
+      "filename": "gallery6.jpg",
+      "path": "/images/gallery/gallery6.jpg",
+      "alt": "Iceland mountain landscape",
+      "category": "landscapes",
+      "tags": ["mountains", "landscape", "vista"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 7,
+      "filename": "gallery7.jpg",
+      "path": "/images/gallery/gallery7.jpg",
+      "alt": "Waterfall in Iceland",
+      "category": "waterfalls",
+      "tags": ["waterfall", "landscape", "nature"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 8,
+      "filename": "gallery8.JPG",
+      "path": "/images/gallery/gallery8.JPG",
+      "alt": "Iceland ice cave",
+      "category": "ice",
+      "tags": ["ice cave", "glacier", "blue ice"],
+      "featured": true,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 9,
+      "filename": "gallery9.jpg",
+      "path": "/images/gallery/gallery9.jpg",
+      "alt": "Black sand beach Iceland",
+      "category": "coastal",
+      "tags": ["beach", "coast", "black sand"],
+      "featured": true,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 10,
+      "filename": "gallery10.jpg",
+      "path": "/images/gallery/gallery10.jpg",
+      "alt": "Aurora borealis display",
+      "category": "aurora",
+      "tags": ["aurora", "northern lights", "night"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 11,
+      "filename": "gallery11.JPG",
+      "path": "/images/gallery/gallery11.JPG",
+      "alt": "Iceland mountain vista",
+      "category": "landscapes",
+      "tags": ["mountains", "landscape", "vista"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 12,
+      "filename": "gallery12.jpg",
+      "path": "/images/gallery/gallery12.jpg",
+      "alt": "Waterfall surrounded by nature",
+      "category": "waterfalls",
+      "tags": ["waterfall", "nature", "landscape"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 13,
+      "filename": "gallery13.jpg",
+      "path": "/images/gallery/gallery13.jpg",
+      "alt": "Coastal cliff formations",
+      "category": "coastal",
+      "tags": ["cliffs", "coast", "ocean"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 14,
+      "filename": "gallery14.jpg",
+      "path": "/images/gallery/gallery14.jpg",
+      "alt": "Glacier lagoon Iceland",
+      "category": "ice",
+      "tags": ["glacier", "lagoon", "ice"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 15,
+      "filename": "gallery15.jpg",
+      "path": "/images/gallery/gallery15.jpg",
+      "alt": "Dramatic Iceland landscape",
+      "category": "landscapes",
+      "tags": ["landscape", "dramatic", "mountains"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 16,
+      "filename": "gallery16.jpg",
+      "path": "/images/gallery/gallery16.jpg",
+      "alt": "Northern Lights over mountains",
+      "category": "aurora",
+      "tags": ["aurora", "mountains", "night"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 17,
+      "filename": "gallery17.jpg",
+      "path": "/images/gallery/gallery17.jpg",
+      "alt": "Iceland waterfall cascade",
+      "category": "waterfalls",
+      "tags": ["waterfall", "cascade", "nature"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 18,
+      "filename": "gallery18.jpg",
+      "path": "/images/gallery/gallery18.jpg",
+      "alt": "Iceland coastal landscape",
+      "category": "coastal",
+      "tags": ["coast", "landscape", "ocean"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 19,
+      "filename": "gallery19.jpg",
+      "path": "/images/gallery/gallery19.jpg",
+      "alt": "Glacier ice formations",
+      "category": "ice",
+      "tags": ["glacier", "ice", "formations"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 20,
+      "filename": "gallery20.jpg",
+      "path": "/images/gallery/gallery20.jpg",
+      "alt": "Mountain landscape Iceland",
+      "category": "landscapes",
+      "tags": ["mountains", "landscape", "vista"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 21,
+      "filename": "gallery21.JPG",
+      "path": "/images/gallery/gallery21.JPG",
+      "alt": "Aurora borealis over Iceland",
+      "category": "aurora",
+      "tags": ["aurora", "northern lights", "landscape"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 22,
+      "filename": "gallery22.jpg",
+      "path": "/images/gallery/gallery22.jpg",
+      "alt": "Iceland waterfall view",
+      "category": "waterfalls",
+      "tags": ["waterfall", "landscape", "nature"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 23,
+      "filename": "gallery23.jpg",
+      "path": "/images/gallery/gallery23.jpg",
+      "alt": "Black sand beach with waves",
+      "category": "coastal",
+      "tags": ["beach", "waves", "coast"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 24,
+      "filename": "gallery24.jpg",
+      "path": "/images/gallery/gallery24.jpg",
+      "alt": "Ice cave blue formations",
+      "category": "ice",
+      "tags": ["ice cave", "blue ice", "glacier"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 25,
+      "filename": "gallery25.jpg",
+      "path": "/images/gallery/gallery25.jpg",
+      "alt": "Dramatic mountain vista",
+      "category": "landscapes",
+      "tags": ["mountains", "dramatic", "landscape"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 26,
+      "filename": "gallery26.jpg",
+      "path": "/images/gallery/gallery26.jpg",
+      "alt": "Northern Lights display over landscape",
+      "category": "aurora",
+      "tags": ["aurora", "night", "landscape"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 27,
+      "filename": "gallery27.jpg",
+      "path": "/images/gallery/gallery27.jpg",
+      "alt": "Iceland waterfall in nature",
+      "category": "waterfalls",
+      "tags": ["waterfall", "nature", "landscape"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 28,
+      "filename": "gallery28.jpg",
+      "path": "/images/gallery/gallery28.jpg",
+      "alt": "Coastal rock formations",
+      "category": "coastal",
+      "tags": ["rocks", "coast", "formations"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 29,
+      "filename": "gallery29.jpg",
+      "path": "/images/gallery/gallery29.jpg",
+      "alt": "Glacier lagoon with ice",
+      "category": "ice",
+      "tags": ["glacier", "lagoon", "ice"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 30,
+      "filename": "gallery30.jpg",
+      "path": "/images/gallery/gallery30.jpg",
+      "alt": "Iceland landscape vista",
+      "category": "landscapes",
+      "tags": ["landscape", "vista", "nature"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 31,
+      "filename": "gallery31.jpg",
+      "path": "/images/gallery/gallery31.jpg",
+      "alt": "Aurora over snowy landscape",
+      "category": "aurora",
+      "tags": ["aurora", "snow", "night"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 32,
+      "filename": "gallery32.jpg",
+      "path": "/images/gallery/gallery32.jpg",
+      "alt": "Massive Iceland waterfall",
+      "category": "waterfalls",
+      "tags": ["waterfall", "massive", "landscape"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 33,
+      "filename": "gallery33.jpg",
+      "path": "/images/gallery/gallery33.jpg",
+      "alt": "Ocean waves on black sand",
+      "category": "coastal",
+      "tags": ["waves", "black sand", "ocean"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 34,
+      "filename": "gallery34.jpg",
+      "path": "/images/gallery/gallery34.jpg",
+      "alt": "Blue ice cave interior",
+      "category": "ice",
+      "tags": ["ice cave", "blue ice", "interior"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 35,
+      "filename": "gallery35.jpg",
+      "path": "/images/gallery/gallery35.jpg",
+      "alt": "Mountain range landscape",
+      "category": "landscapes",
+      "tags": ["mountains", "range", "landscape"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 36,
+      "filename": "gallery36.jpg",
+      "path": "/images/gallery/gallery36.jpg",
+      "alt": "Northern Lights over Iceland",
+      "category": "aurora",
+      "tags": ["aurora", "northern lights", "landscape"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    },
+    {
+      "id": 37,
+      "filename": "gallery37.jpg",
+      "path": "/images/gallery/gallery37.jpg",
+      "alt": "Iceland waterfall landscape",
+      "category": "waterfalls",
+      "tags": ["waterfall", "landscape", "nature"],
+      "featured": false,
+      "aspect_ratio": "landscape"
+    }
+  ],
+  "settings": {
+    "default_category": "all",
+    "images_per_page": 20,
+    "masonry_columns": {
+      "desktop": 3,
+      "tablet": 2,
+      "mobile": 1
+    },
+    "lightbox_enabled": true,
+    "lazy_loading": true
+  }
+}

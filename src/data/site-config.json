@@ -1,0 +1,157 @@
+{
+  "site": {
+    "name": "Aditya Adventures",
+    "tagline": "Epic Photography Expeditions",
+    "description": "Expert-led photography adventures to the world's most breathtaking destinations",
+    "url": "https://adithyaadventures.com",
+    "defaultLocale": "en-US"
+  },
+  "contact": {
+    "email": "hello@adithyaadventures.com",
+    "phone": "+91 73730 76000",
+    "whatsapp": "+917373076000",
+    "instagram": "@adithyasubramaniam"
+  },
+  "colors": {
+    "brand": {
+      "primary": "#00D4AA",
+      "secondary": "#1E3A5F",
+      "accent": "#40E0D0"
+    },
+    "theme": {
+      "dark": "#0F1419",
+      "light": "#F8FAFC",
+      "blue": "#1E3A5F",
+      "green": "#00D4AA"
+    },
+    "semantic": {
+      "success": "#00D4AA",
+      "error": "#EF4444",
+      "warning": "#F59E0B",
+      "info": "#3B82F6"
+    }
+  },
+  "spacing": {
+    "sections": {
+      "desktop": "120px",
+      "tablet": "80px",
+      "mobile": "60px"
+    },
+    "components": {
+      "large": "48px",
+      "medium": "32px",
+      "small": "24px",
+      "tiny": "16px"
+    },
+    "cards": {
+      "desktop": "48px",
+      "tablet": "32px",
+      "mobile": "24px"
+    },
+    "text": {
+      "paragraphs": "24px",
+      "headings": "16px",
+      "list_items": "12px"
+    },
+    "page_margins": {
+      "desktop": "40px",
+      "tablet": "24px",
+      "mobile": "16px"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "primary": "Unbounded",
+      "fallback": "system-ui, -apple-system, sans-serif"
+    },
+    "line_heights": {
+      "headings": 1.2,
+      "body": 1.6,
+      "tight": 1.4
+    },
+    "scales": {
+      "hero": {
+        "desktop": "72px",
+        "tablet": "56px",
+        "mobile": "40px"
+      },
+      "h1": {
+        "desktop": "56px",
+        "tablet": "44px",
+        "mobile": "32px"
+      },
+      "h2": {
+        "desktop": "44px",
+        "tablet": "36px",
+        "mobile": "28px"
+      },
+      "h3": {
+        "desktop": "32px",
+        "tablet": "28px",
+        "mobile": "24px"
+      },
+      "body": {
+        "desktop": "18px",
+        "tablet": "16px",
+        "mobile": "16px"
+      }
+    }
+  },
+  "breakpoints": {
+    "mobile": "0px",
+    "tablet": "768px",
+    "desktop": "1024px",
+    "wide": "1440px"
+  },
+  "animations": {
+    "durations": {
+      "fast": "200ms",
+      "normal": "300ms",
+      "slow": "500ms"
+    },
+    "easings": {
+      "default": "ease-in-out",
+      "smooth": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "bounce": "cubic-bezier(0.68, -0.55, 0.265, 1.55)"
+    }
+  },
+  "layout": {
+    "max_width": "1440px",
+    "content_width": "1200px",
+    "narrow_width": "800px"
+  },
+  "imagery": {
+    "aspect_ratios": {
+      "hero": "16:9",
+      "card": "4:3",
+      "portrait": "3:4",
+      "square": "1:1"
+    },
+    "quality": {
+      "default": 85,
+      "hero": 90,
+      "thumbnail": 75
+    }
+  },
+  "seo": {
+    "default_title": "Aditya Adventures | Iceland Photography Expeditions",
+    "title_template": "%s | Aditya Adventures",
+    "default_description": "Join expert-led photography expeditions to Iceland's most dramatic landscapes. Small groups, epic adventures, unforgettable memories.",
+    "keywords": [
+      "Iceland photography",
+      "Northern Lights tour",
+      "adventure photography",
+      "photography expedition",
+      "Iceland tour",
+      "aurora photography",
+      "landscape photography"
+    ],
+    "og_image": "/images/og-image.jpg"
+  },
+  "features": {
+    "booking_enabled": true,
+    "newsletter_enabled": false,
+    "blog_enabled": false,
+    "testimonials_enabled": true
+  }
+}
