@@ -95,35 +95,43 @@
       "highlights": [
         {
           "title": "GOLDEN CIRCLE",
-          "description": "Discover the Golden Circle—Iceland's most iconic route. Walk between continents at Thingvellir National Park, feel the heat and erupt at Geysir, and stand in awe of the mighty Gullfoss waterfall."
+          "description": "Discover the Golden Circle—Iceland's most iconic route. Walk between continents at Thingvellir National Park, feel the heat and erupt at Geysir, and stand in awe of the mighty Gullfoss waterfall.",
+          "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop"
         },
         {
           "title": "CHASING WATERFALLS",
-          "description": "Stand in awe of Iceland's iconic waterfalls—Skógafoss and Seljalandsfoss, where you can walk behind the curtain of water for a magical perspective. Visit Skógafoss, whose sheer power you'll feel deep in your chest."
+          "description": "Stand in awe of Iceland's iconic waterfalls—Skógafoss and Seljalandsfoss, where you can walk behind the curtain of water for a magical perspective. Visit Skógafoss, whose sheer power you'll feel deep in your chest.",
+          "image": "https://images.unsplash.com/photo-1559628233-100c798642fd?q=80&w=800&auto=format&fit=crop"
         },
         {
           "title": "BLACK SAND BEACH & THE DIAMOND BEACH",
-          "description": "Wander along Iceland's cinematic shoreline—where towering basalt columns meet roaring Atlantic waves at Black Sand Beach, and glittering icebergs wash ashore like scattered jewels at the breathtaking Diamond Beach."
+          "description": "Wander along Iceland's cinematic shoreline—where towering basalt columns meet roaring Atlantic waves at Black Sand Beach, and glittering icebergs wash ashore like scattered jewels at the breathtaking Diamond Beach.",
+          "image": "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?q=80&w=800&auto=format&fit=crop"
         },
         {
           "title": "DC-3 PLANE WRECK ON SOLHEIMASANDUR",
-          "description": "Ride a super jeep across black sand deserts to the haunting remains of a U.S. Navy aircraft, now an otherworldly photo spot."
+          "description": "Ride a super jeep across black sand deserts to the haunting remains of a U.S. Navy aircraft, now an otherworldly photo spot.",
+          "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?q=80&w=800&auto=format&fit=crop"
         },
         {
           "title": "GLACIER HIKE & ICE CAVE ADVENTURE",
-          "description": "For the truly adventurous, step onto a glacier or descend into a crystal-blue ice cave for an unforgettable experience."
+          "description": "For the truly adventurous, step onto a glacier or descend into a crystal-blue ice cave for an unforgettable experience.",
+          "image": "https://images.unsplash.com/photo-1539768942893-daf53e448371?q=80&w=800&auto=format&fit=crop"
         },
         {
           "title": "MYVATN GEOTHERMAL AREA",
-          "description": "Step into a surreal landscape of steaming vents, bubbling mud pools, and volcanic craters—where Iceland's raw geothermal power shapes otherworldly beauty."
+          "description": "Step into a surreal landscape of steaming vents, bubbling mud pools, and volcanic craters—where Iceland's raw geothermal power shapes otherworldly beauty.",
+          "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=800&auto=format&fit=crop"
         },
         {
           "title": "SNÆFELLSNES PENINSULA",
-          "description": "Often called 'Iceland in Miniature,' this stunning peninsula boasts glaciers, volcanoes, lava fields, black and golden beaches, and the iconic Kirkjufell mountain into one unforgettable region."
+          "description": "Often called 'Iceland in Miniature,' this stunning peninsula boasts glaciers, volcanoes, lava fields, black and golden beaches, and the iconic Kirkjufell mountain into one unforgettable region.",
+          "image": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?q=80&w=800&auto=format&fit=crop"
         },
         {
           "title": "CHARMING ICELANDIC VILLAGES",
-          "description": "Discover local culture and warm hospitality in postcard-perfect towns like Vík and Höfn."
+          "description": "Discover local culture and warm hospitality in postcard-perfect towns like Vík and Höfn.",
+          "image": "https://images.unsplash.com/photo-1483982258113-b72862e6cff6?q=80&w=800&auto=format&fit=crop"
         }
       ],
       "includes": [
@@ -199,6 +207,211 @@
       "contact": {
         "phone": "+917373076000",
         "whatsappMessage": "Hi! I'm interested in the Iceland Photography Expedition (March 20-30). Can you provide more details?"
+      }
+    },
+    {
+      "id": 4,
+      "slug": "iceland-midnight-sun-2025",
+      "status": "live",
+      "distance": "1,847 km",
+      "title": "Iceland Midnight Sun",
+      "dates": {
+        "start": "2025-06-05",
+        "end": "2025-06-15"
+      },
+      "duration": "11 days / 10 nights",
+      "difficulty": "Easy–Moderate",
+      "groupSize": "8-12",
+      "price": 249000,
+      "priceUSD": 2999,
+      "currency": "INR",
+      "description": "Experience Iceland under the eternal sun — dramatic sea stacks, volcanic highlands, and the surreal beauty of 24-hour daylight. A photography expedition unlike any other.",
+      "heroImage": "/images/hero/hero1.jpg",
+      "shortDesc": "Photograph Iceland's dramatic landscapes under the magical midnight sun on this unforgettable 11-day expedition.",
+      "stats": {
+        "cars": 3,
+        "travelers": 12,
+        "roadTrips": 1
+      },
+      "itinerary": [
+        {
+          "day": 1,
+          "date": "JUNE 5 - THU",
+          "title": "Arrive in Iceland",
+          "activities": "REACH ICELAND | TRIP BRIEF | DINNER & REST"
+        },
+        {
+          "day": 2,
+          "date": "JUNE 6 - FRI",
+          "title": "Golden Circle Adventure",
+          "activities": "GOLDEN CIRCLE: THINGVELLIR & SILFRA | GULLFOSS | GEYSIR | KERID CRATER"
+        },
+        {
+          "day": 3,
+          "date": "JUNE 7 - SAT",
+          "title": "Waterfalls & Black Sand Beach",
+          "activities": "CHASING WATERFALLS | DC CRASH SITE | BLACK SAND BEACH"
+        },
+        {
+          "day": 4,
+          "date": "JUNE 8 - SUN",
+          "title": "Cliffs, Caves & Glaciers",
+          "activities": "CLIFFS | CAVES | CANYONS | GLACIERS"
+        },
+        {
+          "day": 5,
+          "date": "JUNE 9 - MON",
+          "title": "Glacier Lagoon & Diamond Beach",
+          "activities": "GLACIER LAGOON BOAT RIDE | DIAMOND BEACH | VESTRAHORN"
+        },
+        {
+          "day": 6,
+          "date": "JUNE 10 - TUE",
+          "title": "Vestahorn & East Iceland",
+          "activities": "VESTAHORN | DRIVE TO EGILSSTADIR | DINNER & REST"
+        },
+        {
+          "day": 7,
+          "date": "JUNE 11 - WED",
+          "title": "Studlagil Canyon & Myvatn",
+          "activities": "STUDLAGIL CANYON | EXPLORE MARS-LIKE LANDSCAPES OF MYVATN | GEOTHERMAL BATH"
+        },
+        {
+          "day": 8,
+          "date": "JUNE 12 - THU",
+          "title": "Myvatn & Akureyri",
+          "activities": "MYVATN GEOTHERMAL AREA | DRIVE TO AKUREYRI - THE NORTHERN CAPITAL"
+        },
+        {
+          "day": 9,
+          "date": "JUNE 13 - FRI",
+          "title": "Kirkjufell Mountain",
+          "activities": "DRIVE TO ONE OF THE MOST PHOTOGRAPHED MOUNTAINS IN THE WORLD"
+        },
+        {
+          "day": 10,
+          "date": "JUNE 14 - SAT",
+          "title": "Snæfellsnes Peninsula",
+          "activities": "EXPLORE VOLCANOES & COASTAL TOWN OF ARNARSTAPI | MIDNIGHT SUN SHOOT"
+        },
+        {
+          "day": 11,
+          "date": "JUNE 15 - SUN",
+          "title": "Departure Day",
+          "activities": "EXPLORE REYKJAVIK DOWNTOWN & DEPART AS PER FLIGHT SCHEDULE"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "MIDNIGHT SUN MAGIC",
+          "description": "Experience Iceland's most surreal phenomenon — the midnight sun. Shoot golden-hour landscapes at 1 AM, with soft, cinematic light that lasts all night long.",
+          "image": "https://images.unsplash.com/photo-1477346611705-65d1883cee1e?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "title": "GOLDEN CIRCLE",
+          "description": "Walk between continents at Thingvellir National Park, feel the power of Geysir, and stand in awe of Gullfoss waterfall.",
+          "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "title": "CHASING WATERFALLS",
+          "description": "Stand behind the curtain of Seljalandsfoss and feel the raw power of Skógafoss on Iceland's iconic South Coast.",
+          "image": "https://images.unsplash.com/photo-1559628233-100c798642fd?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "title": "BLACK SAND BEACH & DIAMOND BEACH",
+          "description": "Towering basalt columns meet roaring Atlantic waves at Reynisfjara, while glittering icebergs wash ashore at Diamond Beach.",
+          "image": "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "title": "GLACIER LAGOON BOAT RIDE",
+          "description": "Glide through the otherworldly Jökulsárlón Glacier Lagoon among floating icebergs — a highlight of every Iceland expedition.",
+          "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "title": "STUDLAGIL CANYON",
+          "description": "Iceland's most breathtaking basalt canyon, with a bright blue river cutting through perfect hexagonal columns of volcanic rock.",
+          "image": "https://images.unsplash.com/photo-1539768942893-daf53e448371?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "title": "SNÆFELLSNES PENINSULA",
+          "description": "Often called 'Iceland in Miniature' — glaciers, volcanoes, lava fields, and the iconic Kirkjufell mountain all in one stunning region.",
+          "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "title": "MYVATN GEOTHERMAL AREA",
+          "description": "Steaming vents, bubbling mud pools, and volcanic craters — Iceland's raw geothermal power at its most dramatic.",
+          "image": "https://images.unsplash.com/photo-1483982258113-b72862e6cff6?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "includes": [
+        "Twin-shared accommodations",
+        "4x4 car rentals, fuel & tolls",
+        "National park entries",
+        "Geothermal spa visits",
+        "Shuttle to DC-3 plane wreck",
+        "Glacier lagoon boat ride",
+        "Midnight sun photography sessions",
+        "Professional photography package",
+        "Airport transfers",
+        "Photography workshops",
+        "Group photo editing sessions",
+        "24/7 support during trip"
+      ],
+      "excludes": [
+        "International flight tickets",
+        "Visa charges",
+        "Meals & personal expenses",
+        "Travel insurance",
+        "Photography equipment rental",
+        "Alcoholic beverages"
+      ],
+      "faq": [
+        {
+          "question": "Do I need professional photography experience?",
+          "answer": "Not at all! Our expedition welcomes photographers of all levels. Adithya provides hands-on guidance, workshops, and personalized instruction to help you capture stunning shots regardless of your experience level."
+        },
+        {
+          "question": "What's special about a June Iceland trip?",
+          "answer": "June brings the magical midnight sun — nearly 24 hours of daylight with the most beautiful golden light lasting all night. This opens up incredible photography opportunities that simply don't exist in winter trips."
+        },
+        {
+          "question": "What's the ideal group size?",
+          "answer": "We maintain small groups of maximum 12 travelers to ensure personalized attention, better photography opportunities, and a more intimate experience with Iceland's landscapes."
+        },
+        {
+          "question": "What vehicles will we use for transportation?",
+          "answer": "We use comfortable 4x4 vehicles that can handle Iceland's diverse terrain, including F-roads to reach remote locations. All fuel, tolls, and parking fees are included."
+        },
+        {
+          "question": "Who is the trip leader?",
+          "answer": "Adithya Subramaniam, a professional adventure photographer, leads every expedition. With years of Iceland experience, he knows the best spots and optimal timing for incredible shots."
+        },
+        {
+          "question": "What exactly is included in the package?",
+          "answer": "Twin-shared accommodations, all transportation, national park entries, geothermal spa visits, glacier lagoon boat ride, midnight sun photography sessions, professional photography guidance, and airport transfers."
+        },
+        {
+          "question": "What's not included in the pricing?",
+          "answer": "International flights, visa charges, meals, personal expenses, travel insurance, and photography equipment rental are not included."
+        },
+        {
+          "question": "How should I prepare for Iceland's June weather?",
+          "answer": "June in Iceland is mild but unpredictable. Expect temperatures of 8–14°C. Bring waterproof layers, a light down jacket, and comfortable walking shoes. We'll provide a detailed packing list before departure."
+        }
+      ],
+      "paymentTerms": {
+        "deposit": "50% to confirm booking",
+        "fullPayment": "2 weeks before trip start",
+        "gstTcs": "Additional GST & TCS applicable"
+      },
+      "cancellation": {
+        "free": "Up to 30 days before trip start",
+        "charged25": "15–30 days before trip start (25% cancellation fee)",
+        "noRefund": "Within 14 days of trip start (no refund)"
+      },
+      "contact": {
+        "phone": "+917373076000",
+        "whatsappMessage": "Hi! I'm interested in the Iceland Midnight Sun expedition (June 5-15). Can you provide more details?"
       }
     },
     {

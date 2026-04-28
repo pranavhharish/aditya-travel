@@ -5,18 +5,10 @@ import { useRef } from "react";
 import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
-const highlightImages = [
-  "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1559628233-100c798642fd?q=80&w=800&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?q=80&w=800&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?q=80&w=800&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1539768942893-daf53e448371?q=80&w=800&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=800&auto=format&fit=crop",
-];
-
 interface Highlight {
   title: string;
   description: string;
+  image?: string;
 }
 
 export default function TripHighlights({ highlights }: { highlights: Highlight[] }) {
@@ -67,16 +59,17 @@ export default function TripHighlights({ highlights }: { highlights: Highlight[]
             transition={{ delay: i * 0.08, duration: 0.5 }}
             className="flex-shrink-0 w-64 sm:w-72 rounded-2xl overflow-hidden border border-white/10 bg-white/5"
           >
-            <div className="relative h-44">
-              <Image
-                src={highlightImages[i % highlightImages.length]}
-                alt={h.title}
-                fill
-                className="object-cover"
-                sizes="288px"
-              />
-              {i % 3 === 1 && <div className="absolute inset-0 bg-iceland-green/20 mix-blend-color" />}
-            </div>
+            {h.image && (
+              <div className="relative h-44">
+                <Image
+                  src={h.image}
+                  alt={h.title}
+                  fill
+                  className="object-cover"
+                  sizes="288px"
+                />
+              </div>
+            )}
             <div className="p-5">
               <p className="font-mono text-[9px] tracking-[0.16em] uppercase text-iceland-green mb-2">
                 {String(i + 1).padStart(2, "0")}

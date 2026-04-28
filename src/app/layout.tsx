@@ -3,6 +3,7 @@ import { Unbounded } from "next/font/google";
 import Navigation from "@/components/Navigation/Navigation";
 import Footer from "@/components/Footer/Footer";
 import BookingModalLazy from "@/components/Booking/BookingModalLazy";
+import AuroraLoader from "@/components/Aurora/AuroraLoader";
 import siteConfig from "@/data/site-config.json";
 import "./globals.css";
 
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body
         className={`${unbounded.variable} font-sans antialiased bg-iceland-dark text-white w-full min-h-screen flex flex-col overflow-x-hidden`}
       >
+        <AuroraLoader />
         <Navigation />
         <main className="flex-1 pt-20 lg:pt-24">{children}</main>
         <Footer />

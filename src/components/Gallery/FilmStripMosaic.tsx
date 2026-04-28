@@ -149,114 +149,21 @@ export default function FilmStripMosaic({ photos }: FilmStripMosaicProps) {
     }
   }, [photos.length]);
 
-  const stripPhotos = photos;
-  const heroPhoto = photos[0];
-  const grid1 = photos.slice(1, 3);
-  const grid2 = photos.slice(3, 5);
-
   return (
     <>
-      {/* Film strip */}
-      <div className="border-b border-white/10 bg-iceland-dark">
-        <div className="relative overflow-hidden">
-          {/* Top sprockets */}
-          <div className="flex items-center py-1.5 px-2 border-b border-dashed border-white/15">
-            {Array.from({ length: 40 }).map((_, i) => (
-              <div key={i} className="sprocket mx-2 opacity-40" />
-            ))}
-          </div>
-
-          {/* Photos */}
-          <div className="flex gap-px bg-white/5 overflow-x-auto scrollbar-hide">
-            {stripPhotos.map((photo, i) => (
-              <motion.button
-                key={i}
-                onClick={() => openAt(i)}
-                whileHover={{ scale: 1.03 }}
-                className="relative flex-shrink-0 w-28 sm:w-36 overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-iceland-green"
-              >
-                <img
-                  src={photo.src}
-                  alt={photo.alt}
-                  className="block w-full h-auto object-contain"
-                  loading="lazy"
-                />
-                {i === 3 && (
-                  <div className="absolute inset-0 bg-iceland-green/25 mix-blend-color" />
-                )}
-                <div className="absolute inset-0 bg-iceland-dark/20 hover:bg-transparent transition-all duration-200" />
-              </motion.button>
-            ))}
-          </div>
-
-          {/* Bottom sprockets */}
-          <div className="flex items-center py-1.5 px-2 border-t border-dashed border-white/15">
-            {Array.from({ length: 40 }).map((_, i) => (
-              <div key={i} className="sprocket mx-2 opacity-40" />
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Mosaic grid */}
+      {/* Pinterest masonry grid */}
       <div className="px-4 sm:px-6 lg:px-12 max-w-7xl mx-auto py-8 sm:py-12">
-        <div className="columns-1 sm:columns-2 lg:columns-3 gap-3 sm:gap-4">
-          {/* Hero - spans 2 cols and 2 rows */}
-          <motion.button
-            onClick={() => openAt(0)}
-            whileHover={{ scale: 1.01 }}
-            className="relative w-full rounded-2xl overflow-hidden focus:outline-none mb-3 sm:mb-4 break-inside-avoid"
-            initial={{ opacity: 0, scale: 0.96 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <img
-              src={heroPhoto.src}
-              alt={heroPhoto.alt}
-              className="block w-full h-auto hover:scale-105 transition-transform duration-500"
-              loading="lazy"
-            />
-            <div className="absolute inset-0 bg-iceland-green/10 mix-blend-color opacity-0 hover:opacity-100 transition-opacity duration-300" />
-          </motion.button>
-
-          {/* Right column photos */}
-          {[...grid1, ...grid2].map((photo, i) => (
+        <div className="columns-2 sm:columns-3 lg:columns-4 gap-3 sm:gap-4">
+          {photos.map((photo, i) => (
             <motion.button
               key={i}
-              onClick={() => openAt(i + 1)}
-              whileHover={{ scale: 1.02 }}
-              className="relative w-full rounded-xl overflow-hidden focus:outline-none mb-3 sm:mb-4 break-inside-avoid"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1, duration: 0.5 }}
-            >
-              <img
-                src={photo.src}
-                alt={photo.alt}
-                className="block w-full h-auto hover:scale-105 transition-transform duration-500"
-                loading="lazy"
-              />
-              {i === 1 && (
-                <div className="absolute inset-0 bg-iceland-green/20 mix-blend-color" />
-              )}
-            </motion.button>
-          ))}
-        </div>
-
-        {/* Remaining photos */}
-        <div className="columns-2 sm:columns-3 lg:columns-4 gap-3 sm:gap-4 mt-0 sm:mt-0">
-          {photos.slice(5).map((photo, i) => (
-            <motion.button
-              key={i}
-              onClick={() => openAt(i + 5)}
+              onClick={() => openAt(i)}
               whileHover={{ scale: 1.02 }}
               className="relative w-full rounded-xl overflow-hidden focus:outline-none mb-3 sm:mb-4 break-inside-avoid"
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: (i % 4) * 0.08, duration: 0.5 }}
+              transition={{ delay: (i % 4) * 0.06, duration: 0.5 }}
             >
               <img
                 src={photo.src}
@@ -264,6 +171,7 @@ export default function FilmStripMosaic({ photos }: FilmStripMosaicProps) {
                 className="block w-full h-auto hover:scale-105 transition-transform duration-500"
                 loading="lazy"
               />
+              <div className="absolute inset-0 bg-black/0 hover:bg-black/10 transition-colors duration-200" />
             </motion.button>
           ))}
         </div>
